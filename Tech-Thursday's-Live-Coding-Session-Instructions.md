@@ -42,3 +42,13 @@ Save the class file.
     4. Browse to [https://localhost:5173/](https://localhost:5173/).
     5. Enter `123` as the password for the `lgarcia@mangochango.com` user.
     6. Select the Team Weekly Status App Development team.
+
+
+
+***
+
+AWS EC2 Windows Server instances:
+
+* Group 1: `ec2-18-119-66-42.us-east-2.compute.amazonaws.com`
+* Group 2: `ec2-18-118-219-150.us-east-2.compute.amazonaws.com`
+* Group 3: `ec2-3-136-244-193.us-east-2.compute.amazonaws.com`
