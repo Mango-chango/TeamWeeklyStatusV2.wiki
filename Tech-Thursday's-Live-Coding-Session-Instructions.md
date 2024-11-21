@@ -15,7 +15,7 @@ Sure thing! Here's your text converted to Markdown:
 
 3. Make sure a MongoDB-related Visual Studio project is placed in `D:\source\repos\MongoDB`.
 4. Navigate to the Visual Studio Solution Explorer, right-click on the Solution, and then add the existing project `TeamWeeklyStatus.Infrastructure.MongoDB`.
-5. Expand the MongoDB project and navigate to the **Dependencies > Projects** area. You will notice two projects with a caution icon. Remove both, then re-add them.
+5. Expand the MongoDB project and navigate to the **Dependencies > Projects** area. It's probable you will notice two projects with a caution icon. If this is the case, remove both, then re-add them. If there are no caution or warning icons, go to the following step.
 6. Build the `TeamWeeklyStatus.Infrastructure.MongoDB` project to ensure that the newly introduced code is properly compiled.
 7. Go to the `TeamWeeklyStatus.CompositionRoot` project and include `TeamWeeklyStatus.Infrastructure.MongoDB` project as a reference.
 8. In the `TeamWeeklyStatus.CompositionRoot` project, navigate to the `DependencyInjection` class. Comment out the `using` statements for:
